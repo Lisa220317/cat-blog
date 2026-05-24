@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貓咪日誌 ฅ^•ﻌ•^ฅ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="paw-bg"></div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="hero-emoji">🐾</p>
+            <h1>貓咪日誌</h1>
+            <p class="subtitle">記錄家裡毛孩們的可愛日常 ♡</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="#cats" class="nav-link active">毛孩介紹</a>
+        <a href="#about" class="nav-link">關於我們</a>
+    </nav>
+
+    <main>
+        <section id="cats" class="section">
+            <h2 class="section-title">
+                <span class="title-decoration">ෆ</span>
+                我家的毛孩們
+                <span class="title-decoration">ෆ</span>
+            </h2>
+            <p class="section-desc">點擊卡片可以看更多介紹喔 ♡</p>
+
+            <div class="cat-grid" id="catGrid">
+                <!-- 貓咪卡片由 JS 動態產生 -->
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h2 class="section-title">
+                <span class="title-decoration">ෆ</span>
+                關於我們
+                <span class="title-decoration">ෆ</span>
+            </h2>
+            <div class="about-card">
+                <p>🏠 這裡是一個記錄家中貓咪們生活的小小角落。</p>
+                <p>每一隻毛孩都有自己獨特的個性與故事，希望你會喜歡他們 ♡</p>
+                <p class="about-signature">— 一個被貓咪療癒的鏟屎官</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Made with ♡ and 🐾 · 2026</p>
+    </footer>
+
+    <!-- 貓咪詳細資訊彈窗 -->
+    <div class="modal" id="catModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
